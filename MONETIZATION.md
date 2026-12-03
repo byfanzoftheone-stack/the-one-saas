@@ -1,5 +1,22 @@
 # MONETIZATION
 
+<!-- pricing:begin (generated from the-one-foundation/os/pricing.json; do not edit here) -->
+## Pricing (authoritative)
+
+Plan approved by the owner by delegation on 2026-12-03 and revisable. Any older price table below this block is superseded. Amounts live in Stripe: create each Stripe price to match this block exactly.
+
+| Tier | Price | What the owner pays to serve it (worst case) | After payment fees |
+|---|---|---|---|
+| free (20 AI requests/mo) | Free | $0.014 | - |
+| plus (200 AI requests/mo) | $1/mo | $0.14 | $0.671 |
+| pro (1000 AI requests/mo) | $3/mo | $0.7 | $2.613 |
+
+Model for AI features: `claude-haiku-5-5`. The quotas above only stay safe on this model: before taking payments, enforce the quota in code, set this model, and run `node engines/os-pricing.mjs validate` in the-one-foundation.
+
+Rules: free first; the owner never pays more than the price covers; raise prices only when the owner decides, after real demand. Fee assumption 2.9% + $0.3 per charge (confirm with Stripe). Rates dated 2026-11-03.
+<!-- pricing:end -->
+
+
 ## What the product is
 The One SaaS (brand alias: FanzSpot Labs) is a white-label, multi-vertical workspace: installable modules (jobs, crew, tasks), an "Index of Flow" value loop, and a Command brief. Delivered as a done-with-you setup plus a recurring optimization subscription (see `offer.stack.json`, `whitelabel.config.json`).
 

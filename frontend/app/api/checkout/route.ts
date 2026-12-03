@@ -16,6 +16,7 @@ export async function POST(req: NextRequest) {
   const tierKey = String(body.tier || "");
   const tier = (offers.tiers as any[]).find((t) => t.key === tierKey);
   if (!tier) return NextResponse.json({ detail: "Unknown tier" }, { status: 400 });
+  if (!(Number(tier.monthly_fee) > 0)) return NextResponse.json({ detail: "Free tier needs no checkout" }, { status: 400 });
 
   const secret = process.env.STRIPE_SECRET_KEY;
   const price = process.env[`STRIPE_PRICE_${tierKey.toUpperCase()}`];

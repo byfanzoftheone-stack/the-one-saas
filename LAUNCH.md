@@ -17,7 +17,9 @@ I help {{trade}} teams replace scattered texts with one phone-friendly workspace
 White-label the workspace under your brand. Growth tier includes the white-label pack and weekly optimization. I'll set up your first client with you.
 
 ## Offer line
-Starter $238/mo + $798 setup | Growth $297/mo + $997 setup | Premium $535/mo + $1,595 setup (placeholders pending owner approval).
+Free (20 AI requests/mo) | Plus $1/mo (200 AI requests/mo) | Pro $3/mo (1000 AI requests/mo). No setup fees. Source: the-one-foundation/os/pricing.json (owner-delegated 2026-12-03, revisable).
 
 ## Demo script (3 min)
 1. Start workspace. 2. Install a module. 3. Save a real job. 4. Run the brief. 5. Show Pricing and close.
+
+- [ ] Enforce the monthly AI quota from os/pricing.json and set the model it names before taking payments.

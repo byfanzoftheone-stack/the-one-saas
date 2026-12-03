@@ -1,36 +1,41 @@
 {
   "repo": "the-one-saas",
+  "source": "the-one-foundation/os/pricing.json (owner-delegated plan 2026-12-03)",
   "tiers": [
     {
-      "key": "starter",
-      "setup_fee": 798,
-      "monthly_fee": 238,
+      "key": "free",
+      "name": "Free",
+      "setup_fee": 0,
+      "monthly_fee": 0,
+      "ai_requests_per_month": 20,
       "includes": [
         "index_of_flow_setup",
-        "core_automation",
+        "core_automation"
+      ]
+    },
+    {
+      "key": "starter",
+      "name": "Plus",
+      "setup_fee": 0,
+      "monthly_fee": 1,
+      "ai_requests_per_month": 200,
+      "includes": [
+        "free",
         "monthly_review"
       ]
     },
     {
       "key": "growth",
-      "setup_fee": 997,
-      "monthly_fee": 297,
+      "name": "Pro",
+      "setup_fee": 0,
+      "monthly_fee": 3,
+      "ai_requests_per_month": 1000,
       "includes": [
         "starter",
         "weekly_optimization",
         "white_label_pack"
       ]
-    },
-    {
-      "key": "premium",
-      "setup_fee": 1595,
-      "monthly_fee": 535,
-      "includes": [
-        "growth",
-        "analytics_reporting",
-        "outreach_compounding"
-      ]
     }
   ],
-  "generated_at": "2026-05-09T18:59:17.754Z"
+  "generated_at": "2026-12-03T00:00:00.000Z"
 }
