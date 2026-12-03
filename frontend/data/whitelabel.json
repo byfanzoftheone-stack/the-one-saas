@@ -3,8 +3,8 @@
   "repo": "the-one-saas",
   "vertical": "multi-vertical",
   "offer": {
-    "setup_fee": 997,
-    "monthly_fee": 297,
+    "setup_fee": 0,
+    "monthly_fee": 3,
     "currency": "USD"
   },
   "fulfillment_model": "white_label",
